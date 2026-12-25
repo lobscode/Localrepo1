@@ -1,0 +1,1 @@
+# this is a my Folder is named LocalRepo was created in terminal command mkdir. and after that one folder was created in GitHub is named Localrepo1 for push files from local to remote area.  
